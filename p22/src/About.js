@@ -141,6 +141,7 @@ function About() {
             <div className="team-member">Nidadala Rishikesh</div>
             <div className="team-member">Singireddy Akhil Reddy</div>
             <div className="team-member">Thulla Rakesh</div>
+             <div className="team-member">Nikhitha Gasikanti</div>
           </div>
           <div className="Team-Eatopia">
             <h3>Team Eatopia</h3>
